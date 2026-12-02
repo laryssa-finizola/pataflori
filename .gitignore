@@ -1,0 +1,13 @@
+# Dependências e build
+node_modules
+dist
+
+# Vercel e arquivos locais
+.vercel
+*.local
+.env*
+
+# Sistema e logs
+.DS_Store
+Thumbs.db
+npm-debug.log*
